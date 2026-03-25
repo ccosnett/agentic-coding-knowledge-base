@@ -78,3 +78,7 @@ workflows/
 ## Current Status
 
 This repository is intentionally starting small. The next useful step is to turn this README into a living map and then add topic-specific notes, experiments, and references.
+
+## Codex On GitHub
+
+If you want to use OpenAI Codex from GitHub issues and pull requests in this repository, see [docs/codex-github-setup.md](/Users/johncosnett/PycharmProjects/agentic-coding-knowledge-base/docs/codex-github-setup.md).
